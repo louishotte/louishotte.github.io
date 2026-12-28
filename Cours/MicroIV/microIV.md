@@ -127,3 +127,5 @@ title: Microeconomic Theory IV
 
 1. **Quiz 11: Wednesday Dec 6 at 5h30pm (20 minutes)**
     - On empirical paper: *Commodity Price Shocks and Civil Conflict: Evidence from Colombia*
+
+-->
