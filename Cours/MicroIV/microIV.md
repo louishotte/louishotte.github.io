@@ -9,7 +9,7 @@ title: Microeconomic Theory IV
 > Professor: Louis Hotte<br>
 > [Course Outline](???.pdf)
 
-%%
+<!--
 
 # Important dates:
 
